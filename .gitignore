@@ -1,0 +1,11 @@
+# Jamais de ROM, d'images disque ni de bitstreams dans ce dépôt
+*.rom
+*.adf
+*.hdf
+*.dms
+*.ipf
+*.fs
+*.bin
+*.uss
+*.zip
+*.log
