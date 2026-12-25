@@ -8,7 +8,8 @@ Un **Amiga 1200 gonflé** (68020 à 41 MHz, AGA, Kickstart 3.1) sur la **Sipeed 
 
 Ce dépôt contient la procédure complète, les photos annotées de la carte, **le correctif qui fait démarrer NanoMig sur la 60K** et les pièges rencontrés.
 
-> 📄 Version PDF en gros caractères : [`docs/NanoMig_Tang_Console60K.pdf`](docs/NanoMig_Tang_Console60K.pdf)
+> 📄 Version PDF en gros caractères : [`docs/NanoMig_Tang_Console60K.pdf`](docs/NanoMig_Tang_Console60K.pdf)  
+> 🎬 Vidéo explicative (1 min 35) : [`docs/Amiga_Tang_Console60K.mp4`](docs/Amiga_Tang_Console60K.mp4)
 
 | ![Kickstart 3.1](img/04_kickstart31.png) | ![SysInfo](img/05_sysinfo.png) |
 |---|---|
