@@ -182,7 +182,7 @@ Console sur le **hub** (port DEBUG), SD dedans, puis **F12** :
 ## 9. Reste à faire
 
 - **Manette THEA (THEGamepad, `1c59:0026`, firmware 0x0110)** : gauche/droite OK, **haut/bas inertes**. Son descripteur USB annonce `X, Y, Y, Y, Y` ; le companion retient le premier Y, la croix est sur un Y suivant. Brouillon de signalement : [`upstream/issue-fpga-companion-thegamepad.md`](upstream/issue-fpga-companion-thegamepad.md).
-- Proposer le correctif à NanoMig : [`upstream/issue-nanomig-console60k.md`](upstream/issue-nanomig-console60k.md).
+- Correctif proposé à NanoMig : [issue #254](https://github.com/MiSTle-Dev/NanoMig/issues/254)
 - Garder le CPC en flash et charger NanoMig depuis la SD.
 
 ---
